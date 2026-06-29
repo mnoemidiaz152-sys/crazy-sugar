@@ -63,10 +63,6 @@
    background: rgba(255, 94, 126, 0.2); 
    color: #ff5e7e; 
 }
-.nav-link--cta {
-   background: #ffc23c;
-   color: #d49478;
-}
 @media (max_width: 640px) {
    .site-header__inner {
      flex-direction: column;
