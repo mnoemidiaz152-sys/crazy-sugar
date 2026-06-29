@@ -19,7 +19,7 @@ export const posts = [
         title: 'Torta de Chocolate: ultra dulce',
         category: 'Postres',
         date: '28 jun 2026',
-        excerpt: 'El postre favorito de la casa, con varias capasa de chocolate intenso',
+        excerpt: 'El postre favorito de la casa, con varias capas de chocolate intenso',
         image: torta,
         content: [ 
             'Nuestra Torta de Chocolate es el postre más pedido. Combina bizcochuelo humedo con un ganache de chocolate semiamargo.',
